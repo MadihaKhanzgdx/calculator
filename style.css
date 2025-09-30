@@ -1,0 +1,32 @@
+.main {
+  border: 5px groove rgb(230, 14, 14);
+  width: 202px;
+  margin: 0 auto;
+}
+
+.result {
+  width: 96%;
+  position: relative;
+  top: -2px;
+  background-color: rgba(229, 0, 0, 0.5);
+  color: #fff;
+}
+
+.clearBtn {
+  width: 100%;
+  margin-top: 10px;
+  margin-bottom: 6px;
+   background-color: rgba(229, 0, 0, 0.5);
+}
+
+.btn {
+ background-color: rgba(229, 0, 0, 0.5);
+  width: 45.2px;
+  margin: 1px;
+}
+
+.halfBtn {
+ background-color: rgba(229, 0, 0, 0.5);
+  width: 98.5px;
+  margin-top: 5px;
+}
